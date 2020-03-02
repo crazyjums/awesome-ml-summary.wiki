@@ -1,6 +1,6 @@
 [![](https://cdn.jsdelivr.net/gh/crazyjums/crazyjums.github.io@master/images/tag_bg.jpg)](https://jums.club)   
 
-[中文版本](https://github.com/crazyjums/awesome-ml-summary)   
+[中文版本](https://github.com/crazyjums/awesome-ml-summary/wiki/Home)   
 # <center>Machine Learning Project</center>
 ## 1 Predict
 ### 1.1 LSTM
